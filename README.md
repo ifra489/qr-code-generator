@@ -28,4 +28,5 @@ Generate QR codes from URLs in the terminal using Node.js.
 ```
 ## Screenshots
 ![Screenshot](1.png)
-![23](3.png)
+![23](23.png)
+![23](24.png)
